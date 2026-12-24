@@ -10,6 +10,14 @@
 
 A one-column resume for software engineers and developers. Education, experience and projects sit under small-caps section titles with thin rules, so recruiters can scan it quickly.
 
+## Who this is for
+
+A one-column resume for software engineers and developers.
+
+## Keywords
+
+Aru resume template, Aru resume, US Letter resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
